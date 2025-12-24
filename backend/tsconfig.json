@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020" /* কোডটি কোন ভার্সনের JS-এ রূপান্তর হবে */,
+    "module": "CommonJS" /* Node.js-এর জন্য মডিউল সিস্টেম */,
+    "rootDir": "./src" /* আপনার TS কোডগুলো কোথায় আছে */,
+    "outDir": "./dist" /* কম্পাইল হওয়ার পর JS ফাইলগুলো কোথায় জমা হবে */,
+    "strict": true /* টাইপ চেকিং কড়াকড়ি করবে (নিরাপত্তার জন্য ভালো) */,
+    "esModuleInterop": true /* import express from 'express' ব্যবহার করার সুবিধা দেয় */,
+    "skipLibCheck": true /* লাইব্রেরি ফাইলগুলোর টাইপ চেক করবে না (সময় বাঁচায়) */,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"] /* কোন ফাইলগুলো কম্পাইল করতে হবে */,
+  "exclude": ["node_modules"] /* কোন ফাইলগুলো বাদ দিতে হবে */
+}
